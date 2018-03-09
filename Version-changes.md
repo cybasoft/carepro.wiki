@@ -1,0 +1,66 @@
+Version 2.0.7 | 19 February 2018  Fixed – parent’s view- child gender not reflecting gender in database  Added – Problem list in child’s view tab 
+Version 2.0.6 | 8 January 2018  Invoices can be downloaded as PDF  You can now email parents their children’s invoices  Added notifications to parents when any data is added on their child such as invoice, notes, medication, incident reports, food preferences, contacts, providers or authorized pick-up user   Added notification to admin when a parent registers or new user is registered  Fixed invoice printing/download  Fixed compatibility issue with Linux servers  Minor bug fixes 
+ 
+Version 2.0.5 | 3 January 2018
+* Added parent’s module. - Parents can now view their own children and allows them to add authorized pickup users. They can also view notes and incident reports. - View daycare calendar - Update their own profile (address, phone, password) - Add medications - Add allergies - Add food preferences - Add emergency contacts - Add healthcare providers - CANNOT make any deletions
+* Completed application translation
+* Added email notification for child checkin/out
+* Sidebar navigation now showing active page 
+* Minor fixes of language files  Minor fixes on email template files
+* Fixed – invoice search not returning data* Fixed – sidebar toggle not working  Completed application translation 
+* Minor design improvements 
+ Digital Technologies | https://amdtllc.com | info@amdtllc.com 
+ 
+## Version 2.0.4 | 1 January 2018 
+
+* Updated forgot password email template 
+* Added email settings in config.php 
+* Fixed - not sending forgot password email 
+* Fixed - sql file not creating payment_methods table 
+* Fixed - forgot password page not showing 
+* Fixed - reset password not showing 
+ 
+## Version 2.0.3 | 21 December, 2017 
+
+* Upgrade to use Codeigniter 3.1.6 
+* Upgraded child module o Updated invoicing o Added healthcare providers tab o Added incident report tab on notes o Added contacts o Updated pickup contacts o Social security number is not national ID# to support other countries
+* New login page look
+* Configuration settings are now in application/config/config.php. Setting table removed
+* Updated authentication module
+* Implemented new CI encryption. Please decrypt your data before transferring children database.
+* Updated language translation file
+* Replaced child emergency tab with contacts
+* Switched database engine from MyISAM to InnobDB 
+* Invoice payments are now entered manually
+* Fixed printable children roster
+* Fixed calendar
+* Updated news module 
+* Improved database performance
+* Removed parents access (temporary). This is being updated and will be available in the next few releases 
+* Discontinues help module
+* Removed landing page
+* Discontinued in-app messaging 
+* Discontinued to-dos 
+* Removed subscription and membership database  Discontinued saving payment methods on server 
+* Removed daterangepicker, datepicker, timepicker and color plugins 
+ Digital Technologies | https://amdtllc.com | info@amdtllc.com 
+* Removed multitenancy support including company database table.  Discontinued broadcast module 
+
+## Version 1.21 | 26 October, 2016  
+
+* Updated dashboard landing page
+* Fixed invoice not updating status using manual update 
+* Remove credit card option to save payment methods for a child 
+* Minor bug fixes 
+
+## Version 1.2 | 21 October, 2016  
+
+* Fixed child checkout error 
+* Fixed pickup user information not persisting 
+* Fixed login issue
+* To update from version 1.0, simply copy and replace controller, model and view directories.  
+* Pay attention if you have made any modifications to any files here as they will be overwritten. 
+
+## Version 1.0 | 22 August, 2016 
+
+* Initial public release 
