@@ -1,5 +1,5 @@
-PHP >5.6 (recommends php >7.0)
+* PHP >5.6 (recommends php >7.0)*
 
-MySQL
+* MySQL
 
-SSH access (optional for remote installation)
+* SSH access (optional for remote installation)
