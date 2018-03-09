@@ -1,3 +1,8 @@
+## Version 2.0.8 | 8 March 2018
+
+* Added religion, ethnicity, birthplace to child's demographics
+* Fixed issue with problem list item deletion
+
 ## Version 2.0.7 | 19 February 2018
 
 * Fixed – parent’s view- child gender not reflecting gender in database
