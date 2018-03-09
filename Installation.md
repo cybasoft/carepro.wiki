@@ -1,0 +1,26 @@
+* Copy all application files to the desired installation directory 
+* Create a database
+* Open application/config/database.php and add your database credentials 
+* Open application/config/config.php and update your installation settings  
+* Set your config option maintenance_mode to TRUE then run  `php index.php migration migrate <version number>`  
+* If you do not have command line access, run the daycare.sql script in your database 
+* If you have CLI access, run  `php index.php migration seed <table (optional)>`
+ 
+> The Table option can be left blank to run all available seeds.  
+
+Available seed options: 
+
+`php index.php migration seed users`- Create admin user 
+
+`php index.php migration seed groups` - Create admin, manager, staff and parent groups 
+
+ 
+> IMPORTNANT! Remember to set your application to production in index.php when setup is complete! You can also set environment in your .htaccess by adding SetEnv CI_ENV production 
+
+You will have a default admin user to login into your application for the first time. 
+
+Email: admin@app.com 
+
+Password: password 
+
+> IMPORTANT! Remember to reset the password for the default admin account!
