@@ -1,13 +1,42 @@
-Version 2.0.7 | 19 February 2018  Fixed – parent’s view- child gender not reflecting gender in database  Added – Problem list in child’s view tab 
-Version 2.0.6 | 8 January 2018  Invoices can be downloaded as PDF  You can now email parents their children’s invoices  Added notifications to parents when any data is added on their child such as invoice, notes, medication, incident reports, food preferences, contacts, providers or authorized pick-up user   Added notification to admin when a parent registers or new user is registered  Fixed invoice printing/download  Fixed compatibility issue with Linux servers  Minor bug fixes 
+## Version 2.0.7 | 19 February 2018
+
+* Fixed – parent’s view- child gender not reflecting gender in database
+* Added – Problem list in child’s view tab 
+
+## Version 2.0.6 | 8 January 2018
+
+* Invoices can be downloaded as PDF
+* You can now email parents their children’s invoices
+* Added notifications to parents when any data is added on their child such as invoice, notes, medication, incident reports, food preferences, contacts, providers or authorized pick-up user
+* Added notification to admin when a parent registers or new user is registered
+* Fixed invoice printing/download
+* Fixed compatibility issue with Linux servers
+* Minor bug fixes 
  
-Version 2.0.5 | 3 January 2018
-* Added parent’s module. - Parents can now view their own children and allows them to add authorized pickup users. They can also view notes and incident reports. - View daycare calendar - Update their own profile (address, phone, password) - Add medications - Add allergies - Add food preferences - Add emergency contacts - Add healthcare providers - CANNOT make any deletions
+## Version 2.0.5 | 3 January 2018
+
+* Added parent’s module. 
+- Parents can now view their own children and allows them to add authorized pickup users.
+
+1. View notes and incident reports. 
+
+1. View daycare calendar 
+
+1. Update their own profile (address, phone, password) 
+
+1. Add medications 
+1. Add allergies 
+1. Add food preferences 
+1. Add emergency contacts
+1. Add healthcare providers 
+1. CANNOT make any deletions
 * Completed application translation
 * Added email notification for child checkin/out
 * Sidebar navigation now showing active page 
-* Minor fixes of language files  Minor fixes on email template files
-* Fixed – invoice search not returning data* Fixed – sidebar toggle not working  Completed application translation 
+* Minor fixes of language files 
+* Minor fixes on email template files
+* Fixed – invoice search not returning data* Fixed – sidebar toggle not working 
+* Completed application translation 
 * Minor design improvements 
  Digital Technologies | https://amdtllc.com | info@amdtllc.com 
  
