@@ -1,3 +1,14 @@
+## Version 2.0.9 | 17 April 2018
+
+* Integrated Stripe payment gateway. Parents can pay invoices from their account and managers can process credit cards from a child's account. Stripe account required.
+* Updated language files
+* Updated parent's dashboard
+* Removed `config.php` and `database.php` from `/application/config`. These files must be located inside production and development directories in `/application/config/`.
+* Minor design changes
+* Fixed issue with health tabs not showing in some installations.
+* Fixed issue with creating new user.
+* General performance improvements.
+
 ## Version 2.0.8 | 8 March 2018
 
 * Added religion, ethnicity, birthplace to child's demographics
