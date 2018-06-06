@@ -1,3 +1,15 @@
+## Version 2.1.10 | xx June 2018
+
+* Now parents can pay using PayPal!
+* Added photo album for each child with a slideshow player
+* Added ability to include images/videos in child's daily notes
+* Added a tab for listing inactive children
+* Printing children list highlights inactive children
+* Updated child's registration page
+* Updated child's admin page
+* now run 'php index.php migration run' to run all latest migration (no need for version unless you wish to rollback)
+
+
 ## Version 2.0.9 | 17 April 2018
 
 * Integrated Stripe payment gateway. Parents can pay invoices from their account and managers can process credit cards from a child's account. Stripe account required.
