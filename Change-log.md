@@ -4,10 +4,18 @@
 * Added photo album for each child with a slideshow player
 * Added ability to include images/videos in child's daily notes
 * Added a tab for listing inactive children
+* Added photos for incident reports. Upload photos related to the incident after you record it.
+* Added child's attendance pagination
 * Printing children list highlights inactive children
 * Updated child's registration page
 * Updated child's admin page
 * now run 'php index.php migration run' to run all latest migration (no need for version unless you wish to rollback)
+* Updated lockscreen. Now you will return where you left off before privacy lockscreen.
+* Users admin page now shows user photo thumbnail
+* Fixed broken photos showing if no image is present.
+* Fixed forgotten password blank page
+* Fixed issue with updating user information by admin
+* Performance improvements and code clean up
 
 
 ## Version 2.0.9 | 17 April 2018
