@@ -1,4 +1,4 @@
-## Version 2.1.10 | 6 June 2018
+## Version 2.1.0 | 6 June 2018
 
 * Now parents can pay using PayPal!
 * Added photo album for each child with a slideshow player
