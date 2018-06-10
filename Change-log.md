@@ -1,7 +1,7 @@
 ## Version 2.1.1 | ? June 2018
 * Added ability to assign children and staff to groups
 * Staff can only edit/update children in their groups
-* Printable children roster
+* Printable children roster. (Active children, inactive children, daily attendance, all registered children)
 
 ## Version 2.1.0 | 6 June 2018
 
