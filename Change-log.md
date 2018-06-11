@@ -2,6 +2,7 @@
 * Added ability to assign children and staff to groups
 * Staff can only edit/update children in their groups
 * Printable children roster. (Active children, inactive children, daily attendance, all registered children)
+* Added an optional 'nickname' field for a child
 
 ## Version 2.1.0 | 6 June 2018
 
