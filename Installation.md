@@ -3,7 +3,7 @@
 * Open application/config/production/database.php and add your database credentials 
 * Open application/config/production/config.php and update your installation settings
 If  you are on development/testing server, create the respective directories and copy the database.php and config.php there.
-* Set your config option maintenance_mode to TRUE then run  `php index.php migration run <version number>`  
+* Set your config option maintenance_mode to TRUE then run  `php index.php migration run` to run a new migration copy or just `php index.php migration run <version number>`  to upgrade to the latest migration.
 * If you do not have command line access, run the daycare.sql script in your database 
 * If you have CLI access, run  `php index.php migration seed <table (optional)>`
  
