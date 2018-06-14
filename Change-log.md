@@ -1,8 +1,18 @@
-## Version 2.1.1 | ? June 2018
+## Version 2.1.2 | ? ?
+Check back for updates on progress!
+
+## Version 2.1.1 | 14 June 2018
 * Added ability to assign children and staff to groups
-* Staff can only edit/update children in their groups
+* Checked in children now show a timer
+* Staff can only view/edit/update children in their groups but can checkin/out
 * Printable children roster. (Active children, inactive children, daily attendance, all registered children)
+* New daily attendance roster
+* Added allergy and medication warning icons on children list
 * Added an optional 'nickname' field for a child
+* Design improvements
+* Few bug fixes
+
+Known issues: If you are using PHP v7.2 and encountering count() errors, please downgrade to php v7.1 temporarily while we work on fixing it.
 
 ## Version 2.1.0 | 6 June 2018
 
