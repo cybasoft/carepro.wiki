@@ -31,5 +31,5 @@ Password: password
 * Backup your config folder and overwrite everything else.
 * Replace your config.php and database.php
 * edit your index.php and set environment to development
-* If you have terminal/ssh access, 'php index.php migration run'.
-* If not using terminal/ssh, then use the daycare.sql script. Scroll down and you will see where version 2.1.1 changes begin. Copy the sql commands from that point onward and run them against your database.
+* If you have terminal/ssh access, `php index.php migration run`.
+* If not using terminal/ssh, then use the daycare.sql script included. Scroll down and you will see where version 2.1.1 changes begin. Copy the SQL commands from that point onward and run them against your database.
