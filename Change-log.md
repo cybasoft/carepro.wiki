@@ -2,9 +2,9 @@
 Check back for updates on progress!
 
 ## Version 2.1.1 | 14 June 2018
-* Added ability to assign children and staff to groups
+* Added ability to assign children and staff to rooms
 * Checked in children now show a timer
-* Staff can only view/edit/update children in their groups but can checkin/out
+* Staff can only view/edit/update children in their rooms but can checkin/out
 * Printable children roster. (Active children, inactive children, daily attendance, all registered children)
 * New daily attendance roster
 * Added allergy and medication warning icons on children list
