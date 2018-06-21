@@ -26,10 +26,23 @@ Password: password
 
 > IMPORTANT! Remember to reset the password for the default admin account!
 
+## Upgrading to 2.1.2
+
+* Backup your config folder and overwrite everything else
+* Edit your `application/config/config.php` and `application/config/database.php`
+* Set environment to 'development' in index.php
+* From command line run `php index.php migration run`
+* Set environment back to 'production' in index.php
+* If not using command line, use the daycare.sql script included. Copy script from comment --version 2.1.1 and run the SQL commands against your database.
+* Move all directories inside /assets/uploads/users (pickup, parents, children)  to /assets/uploads/. Delete staff directory.  Your /assets/uploads directory should now have children, content, photos, pickup, users.
+* Login as admin and update settings (refer to your config.php that you backed up)
+* Re-upload logo and invoice logo
+
 ## Upgrading from 2.1.0 to 2.1.1
 
 * Backup your config folder and overwrite everything else.
 * Replace your config.php and database.php
-* edit your index.php and set environment to development
+* Edit your index.php and set environment to development
 * If you have terminal/ssh access, `php index.php migration run`.
+* Change environment back to production in your index.php
 * If not using terminal/ssh, then use the daycare.sql script included. Scroll down and you will see where version 2.1.1 changes begin. Copy the SQL commands from that point onward and run them against your database.
