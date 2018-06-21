@@ -6,6 +6,8 @@
 * Organized upload folders (see upgrade instructions)
 * Added JPG and JPEG extensions for logo and invoice logo
 * Renamed children groups to rooms
+* Generate children attendance based on a date range
+* Attendance reports includes total hours child was checked in for each day
 * Fixed issues with manual SQL script
 
 ## Version 2.1.1 | 14 June 2018
