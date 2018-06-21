@@ -31,7 +31,7 @@ Password: password
 * Backup your config folder and overwrite everything else
 * Edit your `application/config/config.php` and `application/config/database.php`
 * Set environment to 'development' in index.php
-* From command line run `php index.php migration run`
+* From command line run `php index.php migration run` (recommended)
 * Set environment back to 'production' in index.php
 * If not using command line, use the daycare.sql script included. Copy script from comment --version 2.1.1 and run the SQL commands against your database.
 * Move all directories inside /assets/uploads/users (pickup, parents, children)  to /assets/uploads/. Delete staff directory.  Your /assets/uploads directory should now have children, content, photos, pickup, users.
