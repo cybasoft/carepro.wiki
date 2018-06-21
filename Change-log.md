@@ -1,5 +1,12 @@
 ## Version 2.1.2 | ? ?
-Check back for updates on progress!
+* Application settings are now loaded from database
+* General site settings can be updated by an admin from within the application
+* Added billing settings
+* Added theme settings to customize colors with custom CSS
+* Organized upload folders (see upgrade instructions)
+* Added JPG and JPEG extensions for logo and invoice logo
+* Renamed children groups to rooms
+* Fixed issues with manual SQL script
 
 ## Version 2.1.1 | 14 June 2018
 * Added ability to assign children and staff to rooms
