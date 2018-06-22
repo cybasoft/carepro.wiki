@@ -8,7 +8,12 @@
 * Renamed children groups to rooms
 * Generate children attendance based on a date range
 * Attendance reports includes total hours child was checked in for each day
+* General interface update
 * Fixed issues with manual SQL script
+* Fixed required fields issue
+* Fixed attendance reporting issue
+* Fixed password reset issue
+* Fixed alert messages issue
 
 ## Version 2.1.1 | 14 June 2018
 * Added ability to assign children and staff to rooms
