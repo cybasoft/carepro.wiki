@@ -1,6 +1,7 @@
 > ### See the demo for overview of these features.
 
-## Version 2.1.2 | ? ?
+## Version 2.1.2 | 23 June 2018
+
 * Application settings are now loaded from database
 * General site settings can be updated by an admin from within the application
 * Added billing settings
