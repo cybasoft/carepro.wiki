@@ -1,5 +1,11 @@
 > ### See the demo for overview of these features.
 
+## Version 2.1.3 | 19 July 2018
+
+* Fixed child registration modal
+* Fixed auth routes
+* Fixed PHP 7.1 & 7.2 compatibility issues
+
 ## Version 2.1.2 | 23 June 2018
 
 * Application settings are now loaded from database
