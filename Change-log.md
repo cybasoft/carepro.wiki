@@ -2,6 +2,7 @@
 
 ## Version 2.1.5 | 22 July 2018
 
+* Fresh sidebar navigation icons
 * Added notes to rooms
 * Updated rooms design
 * Updated children page
