@@ -1,6 +1,6 @@
 > ### See the demo for overview of these features.
 
-## Version 2.1.5
+## Version 2.1.5 | 22 July 2018
 
 * Added notes to rooms
 * Updated rooms design
