@@ -1,5 +1,14 @@
 > ### See the demo for overview of these features.
 
+## Version 2.1.5
+
+* Added notes to rooms
+* Updated rooms design
+* Updated children page
+* Added medication photos for pill identification
+* General UI improvements
+* Bug fixes and performance improvements
+
 ## Version 2.1.4 | 20 July 2018
 
 * Bug fixes
