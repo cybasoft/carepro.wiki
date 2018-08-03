@@ -1,5 +1,29 @@
 > ### See the demo for overview of these features.
 
+## Version 2.1.6 | Coming soon
+
+* Added modals for child's health module
+* Added medication administration log
+* Added images uploader to attach to medication record for pill identification
+* Added ability to write notes in rooms
+* Added modal form for health section
+* Added ability to delete a photo in full-screen
+* Added ability to force running migration in production environment. Just use php index.php migration run force
+* Added lockscreen timeout option in settings
+* Added child checkin/out option inside a child's record
+* Added settings option to control whether a child can be checked in over more than a day
+* Tawkto integration for in-app chat
+* Added form persistence to allow retaining data in forms when validation fails
+* New login/registration design
+* Custom background for login in settings
+* Fixes to parent's account
+* You can now turn on/off paypal or Stripe payment method
+* You can add pre-defined invoice terms in settings>billing
+* Improved query performance issues
+* Updated profile page
+* Updated events and calendar pages
+* Added a simple file manager to save forms and templates you need to share with staff
+
 ## Version 2.1.5 | 22 July 2018
 
 * Fresh sidebar navigation icons
