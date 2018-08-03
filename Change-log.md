@@ -23,9 +23,6 @@
 * Updated profile page
 * Updated events and calendar pages
 * Added a simple file manager to save forms and templates you need to share with staff
-
-## Version 2.1.5 | 22 July 2018
-
 * Fresh sidebar navigation icons
 * Added notes to rooms
 * Updated rooms design
