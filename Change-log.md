@@ -1,6 +1,6 @@
 > ### See the demo for overview of these features.
 
-## Version 2.1.5 | Coming soon
+## Version 2.1.6 | Coming soon
 
 * Added modals for child's health module
 * Added medication administration log
@@ -25,6 +25,9 @@
 * Added a simple file manager to save forms and templates you need to share with staff
 * Fresh sidebar navigation icons
 * Added notes to rooms
+
+## Version 2.1.5
+
 * Updated rooms design
 * Updated children page
 * Added medication photos for pill identification
