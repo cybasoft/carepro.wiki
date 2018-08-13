@@ -1,6 +1,6 @@
 > ### See the demo for overview of these features.
 
-## Version 2.1.6 | Coming soon
+## Version 2.1.6 | 13 Aug 2018
 
 * Added modals for child's health module
 * Added medication administration log
