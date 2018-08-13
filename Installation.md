@@ -1,4 +1,4 @@
-**From version 2.1.6, we no longer provide a . database file. You will need CLI access to perform installation and upgrades**
+**From version 2.1.6, we no longer provide the daycare.sql database file. You will need CLI access to perform installation and upgrades**
 
 * Copy all application files to the desired installation directory
 * For upgrades, you can skip overwriting `/system` directory. You can also skip any existing directory inside `/assets/plugins`.
