@@ -25,6 +25,8 @@
 * Added a simple file manager to save forms and templates you need to share with staff
 * Fresh sidebar navigation icons
 * Added notes to rooms
+* Fixed migration issues
+* Added ability to refresh migrations
 
 ## Version 2.1.5
 
