@@ -21,7 +21,7 @@ Available seed options:
  
 > IMPORTNANT! Remember to set your application to production in index.php when setup is complete! You can also set environment in your .htaccess by adding `SetEnv CI_ENV production`
 
-After seeding, you will have a default admin user to login into your application for the first time. 
+After seeding, you will have a default admin user to login into your application for the first time.
 
 > Email: admin@app.com 
 
@@ -29,6 +29,8 @@ After seeding, you will have a default admin user to login into your application
 
 
 > IMPORTANT! Remember to reset the password for the default admin account!
+
+> You can reload migrations by running `php index.php migration refresh`. You must be in development environment. All data will be lost
 
 ## Upgrading to 2.1.2
 
