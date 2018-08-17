@@ -2,12 +2,13 @@
 
 ## Version 2.1.7 | 17 Aug 2018
 
-* Fixed translations
-* Fixed 404 errors on  some Linux hosts
-* Fixed migration refresh issue
-* Fixed file module notifications
-* Fixed news modules
-* Fixed issues with installations
+* Fixed - translations
+* Fixed - 404 errors on  some Linux hosts
+* Fixed - migration refresh issue
+* Fixed - file module notifications
+* Fixed - news modules
+* Fixed - issues with installations
+* Fixed - unable to update child's information
 
 ## Version 2.1.6 | 13 Aug 2018
 
