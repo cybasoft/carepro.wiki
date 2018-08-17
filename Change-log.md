@@ -1,5 +1,14 @@
 > ### See the demo for overview of these features.
 
+## Version 2.1.7 | 17 Aug
+
+* Fixed translations
+* Fixed 404 errors on  some Linux hosts
+* Fixed migration refresh issue
+* Fixed file module notifications
+* Fixed news modules
+* Fixed issues with installations
+
 ## Version 2.1.6 | 13 Aug 2018
 
 * Added modals for child's health module
