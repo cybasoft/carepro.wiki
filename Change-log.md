@@ -1,6 +1,6 @@
 > ### See the demo for overview of these features.
 
-## Version 2.1.7 | 17 Aug
+## Version 2.1.7 | 17 Aug 2018
 
 * Fixed translations
 * Fixed 404 errors on  some Linux hosts
