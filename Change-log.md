@@ -1,5 +1,11 @@
 > ### See the demo for overview of these features.
 
+## Version 2.1.7.1 | 18 Aug 2018
+
+* Fixed - users registration defaults to parent
+* Fixed - user form values not persisting on failed validation
+* Fixed - registration redirecting to login
+
 ## Version 2.1.7 | 17 Aug 2018
 
 * Fixed - translations
