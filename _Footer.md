@@ -1,0 +1,1 @@
+We offer one-time installation support. Check it out at [http://amdtllc.com/support-pricing](http://amdtllc.com/support-pricing)
