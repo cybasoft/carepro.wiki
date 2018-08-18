@@ -1,5 +1,15 @@
 **From version 2.1.6, we no longer provide the daycare.sql database file. You will need CLI access to perform installation and upgrades**
 
+## Quick steps
+Assuming this is new installation or complete re-install (all previous data is lost)
+1. Copy all files to your install directory
+2. Edit index.php and change APP_ENV from 'development' to 'production'
+3. Edit application/config/database.php and add your database credentials
+4. Edit application/config/config.php and add URL of your installation e.g. `http://example.com/` <-- note the trailing slash.
+5. Open terminal from root of your application and run `php index.php migration refresh`
+6. Login to your app using `admin@app.com/password`
+
+## Detailed steps
 * Copy all application files to the desired installation directory
 * For upgrades, you can skip overwriting `/system` directory. You can also skip any existing directory inside `/assets/plugins`.
 * Create a database
@@ -31,24 +41,3 @@ After seeding, you will have a default admin user to login into your application
 > IMPORTANT! Remember to reset the password for the default admin account!
 
 > You can reload migrations by running `php index.php migration refresh`. You must be in development environment. All data will be lost
-
-## Upgrading to 2.1.2
-
-* Backup your config folder and overwrite everything else
-* Edit your `application/config/config.php` and `application/config/database.php`
-* Set environment to 'development' in index.php
-* From command line run `php index.php migration run` (recommended)
-* Set environment back to 'production' in index.php
-* If not using command line, use the daycare.sql script included. Copy script from comment --version 2.1.1 and run the SQL commands against your database.
-* Move all directories inside /assets/uploads/users (pickup, parents, children)  to /assets/uploads/. Delete staff directory.  Your /assets/uploads directory should now have children, content, photos, pickup, users.
-* Login as admin and update settings (refer to your config.php that you backed up)
-* Re-upload logo and invoice logo
-
-## Upgrading from 2.1.0 to 2.1.1
-
-* Backup your config folder and overwrite everything else.
-* Replace your config.php and database.php
-* Edit your index.php and set environment to development
-* If you have terminal/ssh access, `php index.php migration run`.
-* Change environment back to production in your index.php
-* If not using terminal/ssh, then use the daycare.sql script included. Scroll down and you will see where version 2.1.1 changes begin. Copy the SQL commands from that point onward and run them against your database.
