@@ -1,5 +1,9 @@
 > ### See the demo for overview of these features.
 
+## Version 2.1.7.2 | 29 Aug 2018
+
+* Fixed - unable to delete user
+
 ## Version 2.1.7.1 | 18 Aug 2018
 
 * Fixed - users registration defaults to parent
