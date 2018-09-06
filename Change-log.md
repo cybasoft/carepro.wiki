@@ -1,5 +1,14 @@
 > ### See the demo for overview of these features.
 
+## Version 2.1.7.3 | 6 Sep 2018
+
+* Fixed - Missing fields on user update
+* Fixed - Missing parent's detaisl in child's page
+* Fixed - Error updating food preference
+* Added - Ability to delete food intake records
+* Added - Parents can update food preferences
+* Minor design updates
+
 ## Version 2.1.7.2 | 29 Aug 2018
 
 * Fixed - unable to delete user
