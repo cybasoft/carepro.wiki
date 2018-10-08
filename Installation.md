@@ -6,7 +6,8 @@ Assuming this is new installation or complete re-install (all previous data is l
 2. Edit index.php and change APP_ENV from 'development' to 'production'
 3. Edit application/config/database.php and add your database credentials
 4. Edit application/config/config.php and add URL of your installation e.g. `http://example.com/` <-- note the trailing slash.
-5. Open terminal from root of your application and run `php index.php migration refresh`
+5. Open terminal from root of your application and run `php index.php migration run`
+> If this is a fresh re-install, you can run `php index.php migration refresh' to overwrite the entire database
 6. Login to your app using `admin@app.com/password`
 
 ## Detailed steps
