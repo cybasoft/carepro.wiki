@@ -1,4 +1,3 @@
-> ### See the demo for overview of these features.
 ## Version 2.1.9 | 8 Oct 2018
 * Fresh new look! A cleaner looking theme
 * Fixed modals
@@ -10,12 +9,14 @@
 * Upgraded news module
 * Re-designed rooms
 * Re-designed child invoice tab
+* Added database seeders for children, users and news
+* Added news categories
 
 ## Version 2.1.8 | Sep 2018
 * Added - simple file manager
 * Minor bugs and fixes
 
-## Version 2.1.7.4
+## Version 2.1.7.4 | Sep 2018
 
 * Added messages module
 * Improved mailer performance
