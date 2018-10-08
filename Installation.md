@@ -42,3 +42,8 @@ After seeding, you will have a default admin user to login into your application
 > IMPORTANT! Remember to reset the password for the default admin account!
 
 > You can reload migrations by running `php index.php migration refresh`. You must be in development environment. All data will be lost
+
+# Advanced
+## For developers
+1. Run `composer install` to install dependencies
+1. Open `application/models/Conf.php` and set `ENVIRONMENT="development"` in the debug section
