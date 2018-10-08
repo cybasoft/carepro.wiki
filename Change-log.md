@@ -1,4 +1,24 @@
 > ### See the demo for overview of these features.
+## Version 2.1.9
+* Added new theme
+* Fixed modals
+* Updated WYSIWYG editors
+* Fixed minor issues on parent's dashboard
+* Improved database queries and performance
+* Added debugger for developers
+* Added search tool to checked-out children
+* Upgraded news module
+* Re-designed rooms
+* Re-designed child invoice tab
+
+## Version 2.1.8
+* Added - simple file manager
+* Minor bugs and fixes
+
+## Version 2.1.7.4
+
+* Added messages module
+* Improved mailer performance
 
 ## Version 2.1.7.3 | 6 Sep 2018
 
