@@ -1,5 +1,5 @@
 > ### See the demo for overview of these features.
-## Version 2.1.9
+## Version 2.1.9 | 8 Oct 2018
 * Fresh new look! A cleaner looking theme
 * Fixed modals
 * Updated WYSIWYG editors
@@ -11,7 +11,7 @@
 * Re-designed rooms
 * Re-designed child invoice tab
 
-## Version 2.1.8
+## Version 2.1.8 | Sep 2018
 * Added - simple file manager
 * Minor bugs and fixes
 
