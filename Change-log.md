@@ -1,6 +1,6 @@
 > ### See the demo for overview of these features.
 ## Version 2.1.9
-* Added new theme
+* Updated theme design
 * Fixed modals
 * Updated WYSIWYG editors
 * Fixed minor issues on parent's dashboard
