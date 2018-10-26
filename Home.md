@@ -1,4 +1,4 @@
-Welcome to the daycarepro wiki!
+Welcome to the CarePro wiki!
 
 # CURRENT VERSION: 2.2.0
 
